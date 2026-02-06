@@ -1,0 +1,301 @@
+.header {
+  width: 100%;
+  background: #fff;
+  font-family: inherit;
+  padding-left: 100px;
+  padding-right: 100px;
+}
+
+.headerTop {
+  background: white;
+  color: black;
+  font-size: 12px;
+}
+
+.headerTopInner {
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.headerContact,
+.headerSettings {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dot {
+  width: 4px;
+  height: 4px;
+  background: #666;
+  border-radius: 50%;
+}
+
+.headerPromo {
+  font-weight: 900;
+}
+
+.arrow {
+  margin-left: 6px;
+}
+
+.headerMiddle {
+  border-bottom: 1px solid #eee;
+}
+
+.headerMiddleInner {
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.logo {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+}
+
+.brandName {
+  font-weight: 1000;
+  font-size: 20px;
+  color: #111;
+}
+
+.searchBox {
+  flex: 1;
+  max-width: 560px;
+  height: 48px;
+  border: 1px solid #eee;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.searchInput {
+  flex: 1;
+  height: 100%;
+  border: 0;
+  outline: 0;
+  padding: 0 16px;
+  font-size: 13px;
+}
+
+.divider {
+  width: 1px;
+  height: 60%;
+  background: #eee;
+}
+
+.categoryBtn {
+  height: 100%;
+  border: 0;
+  background: #fffcfc;
+  padding: 0 16px;
+  font-size: 12px;
+  font-weight: 900;
+  cursor: pointer;
+  color: #727272;
+}
+
+.caret {
+  margin-left: 6px;
+}
+
+.searchBtn {
+  height: 100%;
+  width: 52px;
+  border: 0;
+  background: #18c7b0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.whiteIcon {
+  filter: invert(1);
+  width: 16px;
+  height: 16px;
+}
+
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.iconBtn {
+  position: relative;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+}
+
+.badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  min-width: 18px;
+  height: 18px;
+  background: #18c7b0;
+  color: #053b36;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.storeInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 10px;
+  border-left: 1px solid #eee;
+}
+
+.storeIcon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #f4f4f4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 130px;
+}
+
+.smallIcon {
+  width: 16px;
+  height: 16px;
+}
+
+.storeText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 130px;
+}
+
+.storeTitle {
+  font-size: 12px;
+  font-weight: 900;
+  color: #222;
+}
+
+.storeSub {
+  font-size: 11px;
+  color: #777;
+}
+
+
+.headerBottom {
+  border-bottom: 1px solid #eee;
+}
+
+.headerBottomInner {
+  height: 56px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.allCategoriesBtn {
+  height: 38px;
+  padding: 0 16px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  background: #111111;
+  font-size: 12px;
+  font-weight: 900;
+  cursor: pointer;
+  color: #fff;
+}
+
+.navMenu {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.navLink {
+  text-decoration: none;
+  color: #555;
+  font-weight: 900;
+  font-size: 13px;
+}
+
+.navLinkActive {
+  color: #18c7b0;
+}
+
+
+@media (max-width: 1024px) {
+  .storeInfo {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .headerMiddleInner {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .searchBox {
+    order: 3;
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .headerTop {
+    display: none;
+  }
+
+  .headerBottom {
+    display: none;
+  }
+
+  .brandName {
+    font-size: 16px;
+  }
+
+  .iconBtn {
+    width: 34px;
+    height: 34px;
+  }
+}
+.Header-icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
